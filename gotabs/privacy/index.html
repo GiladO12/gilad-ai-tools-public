@@ -14,7 +14,7 @@
 </header>
 <main>
   <h1>GoTabs privacy policy</h1>
-  <p class="meta">Applies to GoTabs 1.8.0 and later until replaced · Effective <time datetime="2026-12-06">6 December 2026</time></p>
+  <p class="meta">Applies to GoTabs 1.8.1 and later until replaced · Effective <time datetime="2026-12-08">8 December 2026</time></p>
 
   <div class="card">
     <p>GoTabs lets you save, organize and open searches in Gmail. It runs on mail.google.com and in its extension pages. Your settings stay in your Chrome profile by default. The developer operates no GoTabs server and receives no copy of your data. There are no ads, analytics or telemetry.</p>
@@ -27,8 +27,24 @@
     <li><strong>Searches.</strong> Saving a search can read the query from Gmail’s search box or page address. GoTabs compares the page address with saved searches locally to highlight the active tab. It does not save a browsing history. Selecting a search or label opens it in Gmail, where Google processes it. A query can itself contain names, addresses, subject text or other sensitive details.</li>
     <li><strong>Labels.</strong> GoTabs uses the label under the pointer for the Gmail menu. Refreshing the drawer reads navigation links available for that account, including links GoTabs temporarily hides. The cache can be incomplete. Suppression changes the display of recognized links until you restore them. Local organization does not rename, delete or change Gmail labels or messages.</li>
     <li><strong>Configuration.</strong> Chrome’s local extension storage holds addresses, tab IDs, names, queries, colors, icons, flags, order and additional imported properties. It also holds status, consent, random device identifiers, revisions, recovery copies, nicknames, account colors, display choices, folders, pins, favorites, cached label names, templates and trash.</li>
-    <li>GoTabs does not retrieve message bodies, senders, message subjects, attachment contents, passwords or authentication cookies. It does not use the Gmail API. A manual update check asks Chrome for update status. The Store link opens the existing item.</li>
+    <li>GoTabs does not retrieve message bodies, senders, message subjects, attachment contents, passwords or authentication cookies. It does not use the Gmail API. The Store link opens the existing item.</li>
   </ul>
+
+  <h2>Managing multiple accounts</h2>
+
+  <p>When you open the compact Control Center in a Gmail tab, it can display other configured Gmail addresses and their saved searches inside that Gmail page. The account being managed can differ from the one currently open. The compact interface shares the Gmail page. A closed shadow root does not create a separate security boundary. Other accounts’ saved searches and addresses can be visible on screen while you manage them in a Gmail tab. When sharing your screen, use the full extension page in a separate, unshared window or pause sharing before selecting another account.</p>
+
+  <h2>Full-page navigation</h2>
+
+  <p>Opening the full page can temporarily place your selected account address, list filter, selected item identifiers, collapsed items and scroll position in Chrome extension session storage. The full page removes the handoff after reading it. An interrupted handoff can remain until the session ends. The extension page URL can contain the selected address, language, section and a random reference. These URLs may appear in local browser history.</p>
+
+  <h2>Local label display</h2>
+
+  <p>GoTabs can compare Gmail navigation links, parent paths, label attributes, link titles and visible link text locally to recognize a label or a nested path. It can temporarily hide verified links and matching numeric unread badges. Other controls or unsupported rows may remain visible. This changes the display in your browser only. It does not change Gmail labels or messages.</p>
+
+  <h2>Update checks</h2>
+
+  <p>When you press <strong>Check for updates</strong>, GoTabs asks Chrome’s own update service whether an update is available. GoTabs makes this request only when you press the button. Chrome manages its normal extension update process separately.</p>
 
   <h2>Chrome Sync and transfers</h2>
 
