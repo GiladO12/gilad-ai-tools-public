@@ -14,7 +14,7 @@
 </header>
 <main>
   <h1>GoTabs privacy policy</h1>
-  <p class="meta">Applies to GoTabs 1.8.1 and later until replaced · Effective <time datetime="2026-12-08">8 December 2026</time></p>
+  <p class="meta">Applies to GoTabs 1.8.2 and later until replaced · Effective <time datetime="2026-12-08">8 December 2026</time></p>
 
   <div class="card">
     <p>GoTabs lets you save, organize and open searches in Gmail. It runs on mail.google.com and in its extension pages. Your settings stay in your Chrome profile by default. The developer operates no GoTabs server and receives no copy of your data. There are no ads, analytics or telemetry.</p>
@@ -25,7 +25,7 @@
   <ul>
     <li><strong>Accounts.</strong> To keep settings separate, GoTabs reads your active address from the Google Account control or, if absent, the address at the end of the Gmail page title. The rest of the title is discarded. Management checks account controls in open Gmail tabs so you can switch to a matching account. You can also enter addresses yourself. Opening a closed account with your confirmation includes its address in the Gmail URL.</li>
     <li><strong>Searches.</strong> Saving a search can read the query from Gmail’s search box or page address. GoTabs compares the page address with saved searches locally to highlight the active tab. It does not save a browsing history. Selecting a search or label opens it in Gmail, where Google processes it. A query can itself contain names, addresses, subject text or other sensitive details.</li>
-    <li><strong>Labels.</strong> GoTabs uses the label under the pointer for the Gmail menu. Refreshing the drawer reads navigation links available for that account, including links GoTabs temporarily hides. The cache can be incomplete. Suppression changes the display of recognized links until you restore them. Local organization does not rename, delete or change Gmail labels or messages.</li>
+    <li><strong>Labels.</strong> GoTabs uses the label under the pointer for the Gmail menu. Refreshing the drawer reads navigation links available for that account, including links GoTabs temporarily hides. The cache can be incomplete. You can restore hidden label controls at any time. Local organization does not rename, delete or change Gmail labels or messages.</li>
     <li><strong>Configuration.</strong> Chrome’s local extension storage holds addresses, tab IDs, names, queries, colors, icons, flags, order and additional imported properties. It also holds status, consent, random device identifiers, revisions, recovery copies, nicknames, account colors, display choices, folders, pins, favorites, cached label names, templates and trash.</li>
     <li>GoTabs does not retrieve message bodies, senders, message subjects, attachment contents, passwords or authentication cookies. It does not use the Gmail API. The Store link opens the existing item.</li>
   </ul>
@@ -40,7 +40,7 @@
 
   <h2>Local label display</h2>
 
-  <p>GoTabs can compare Gmail navigation links, parent paths, label attributes, link titles and visible link text locally to recognize a label or a nested path. It can temporarily hide verified links and matching numeric unread badges. Other controls or unsupported rows may remain visible. This changes the display in your browser only. It does not change Gmail labels or messages.</p>
+  <p>GoTabs checks navigation links, parent paths, row structure, label attributes, accessible names and visible text locally to identify labels. It can temporarily hide a verified link, its numeric unread badge or a recognized row including its icon and label options. Unsupported elements may stay visible. Choose Restore Gmail labels to use Gmail’s original controls. This changes only the display in your browser. Gmail labels and messages remain unchanged.</p>
 
   <h2>Update checks</h2>
 
@@ -56,7 +56,7 @@
 
   <p>A tab export can include multiple account addresses and settings. A workspace export is per account and includes private queries, labels, templates and deleted items. It is a readable JSON file. Keep it secure. Clipboard operations occur on your copy or paste action. You control exported files, clipboard history and any services used to share them.</p>
 
-  <p>Before configuration replacement, conflict resolution or workspace restoration, GoTabs keeps local recovery copies that can include prior synchronized versions. Trash and recovery copies have no automatic expiry. A deletion received from another device may bypass local trash. Export before major changes. Replacing active data can leave older recovery copies. Clearing local extension data or removing the extension clears its local storage. Files and synced records can remain.</p>
+  <p>Before configuration replacement, conflict resolution or workspace restoration, GoTabs keeps local recovery copies that can include prior synchronized versions. GoTabs configuration trash and recovery copies have no automatic expiry. You can restore entries, permanently delete an entry or empty the selected account’s local GoTabs trash. A purge cannot be undone through Trash. It does not delete Gmail messages, Gmail labels, separate recovery copies, exports or Chrome Sync records. Those copies may still contain earlier data. A deletion received from another device may bypass local trash. Export before major changes. Replacing active data can leave older recovery copies. Clearing local extension data or removing the extension clears its local storage. Files and synced records can remain.</p>
 
   <p>Turning sync off stops participation on that device. To request removal, first export a backup, turn sync off for the account on all participating devices, then review and confirm removal of each reachable device’s own record on that device. Other copies may remain, including records on unavailable devices, copies already delivered and data retained by Google. GoTabs cannot verify their removal.</p>
 
