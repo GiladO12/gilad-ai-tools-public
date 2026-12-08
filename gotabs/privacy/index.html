@@ -14,10 +14,10 @@
 </header>
 <main>
   <h1>GoTabs privacy policy</h1>
-  <p class="meta">Applies to GoTabs 1.8.2 and later until replaced · Effective <time datetime="2026-12-08">8 December 2026</time></p>
+  <p class="meta">Applies to GoTabs 1.9.0 and later until replaced · Effective <time datetime="2026-12-08">8 December 2026</time></p>
 
   <div class="card">
-    <p>GoTabs lets you save, organize and open searches in Gmail. It runs on mail.google.com and in its extension pages. Your settings stay in your Chrome profile by default. The developer operates no GoTabs server and receives no copy of your data. There are no ads, analytics or telemetry.</p>
+    <p>GoTabs helps you organize Gmail work with search tabs and optional conversation tracking, follow-ups, a local dashboard and reply templates. It runs on mail.google.com and in its extension pages. Your settings stay in your Chrome profile by default. The developer operates no GoTabs server and receives no copy of your data. There are no ads, analytics or telemetry.</p>
   </div>
 
   <h2>Information used</h2>
@@ -27,10 +27,14 @@
     <li><strong>Searches.</strong> Saving a search can read the query from Gmail’s search box or page address. GoTabs compares the page address with saved searches locally to highlight the active tab. It does not save a browsing history. Selecting a search or label opens it in Gmail, where Google processes it. A query can itself contain names, addresses, subject text or other sensitive details.</li>
     <li><strong>Labels.</strong> GoTabs uses the label under the pointer for the Gmail menu. Refreshing the drawer reads navigation links available for that account, including links GoTabs temporarily hides. The cache can be incomplete. You can restore hidden label controls at any time. Local organization does not rename, delete or change Gmail labels or messages.</li>
     <li><strong>Configuration.</strong> Chrome’s local extension storage holds addresses, tab IDs, names, queries, colors, icons, flags, order and additional imported properties. It also holds status, consent, random device identifiers, revisions, recovery copies, nicknames, account colors, display choices, folders, pins, favorites, cached label names, templates and trash.</li>
-    <li>GoTabs does not retrieve message bodies, senders, message subjects, attachment contents, passwords or authentication cookies. It does not use the Gmail API. The Store link opens the existing item.</li>
+    <li><strong>Conversation tracking.</strong> When you choose Manage conversation, GoTabs checks the account, current Gmail route, visible selection, thread identifiers and label presentation. It uses a verified sidebar label to interpret a label list. Saving keeps the stable thread ID, mapped label evidence, dates, status, urgency, and any private title, note, organization, project or next action you enter. It does not copy received messages or use their subjects or senders for identification. Rechecking is manual. Missing labels can leave a last-known value marked unconfirmed. A dashboard jump opens the conversation in Gmail, which can mark it read. Registering selected rows does not open them or change Gmail labels.</li>
+    <li><strong>Reply templates.</strong> With this module enabled, GoTabs detects supported editors on focus. Opening the picker temporarily snapshots the active editor, including any signature and quoted correspondence, to detect changes. It checks whether a subject is empty and uses the current selection. You may explicitly copy selected text into a template. Stored templates can contain names, message text, formatting, subjects, shortcuts, folders, favorites, sharing choices and recent-use information. Preview values are applied locally. Inserting changes the draft, optionally including an empty new-message subject. Gmail may autosave it to Google. GoTabs does not set recipients or send. Undo is available for an unchanged insertion.</li>
+    <li>GoTabs does not scan your mailbox, use the Gmail API, access passwords or authentication cookies, or connect to a spreadsheet or AI service. The Store link opens the existing item.</li>
   </ul>
 
   <h2>Managing multiple accounts</h2>
+
+  <p>Workflow and reply records are kept separately for each Gmail address. The dashboard combines enabled accounts on this device. Private titles, follow-ups and other local information may appear together. Explicit template sharing makes the template available to selected local accounts. Revocation cannot recall independent copies or inserted text.</p>
 
   <p>When you open the compact Control Center in a Gmail tab, it can display other configured Gmail addresses and their saved searches inside that Gmail page. The account being managed can differ from the one currently open. The compact interface shares the Gmail page. A closed shadow root does not create a separate security boundary. Other accounts’ saved searches and addresses can be visible on screen while you manage them in a Gmail tab. When sharing your screen, use the full extension page in a separate, unshared window or pause sharing before selecting another account.</p>
 
@@ -53,6 +57,8 @@
   <p>Workspace organization stays in this profile. Copying a tab or applying a template creates independent searches in the selected accounts. Each destination’s sync choice applies. Restoring a workspace can replace tabs and propagate those changes under existing consent.</p>
 
   <h2>Files, retention and removal</h2>
+
+  <p>Workflow records and reply libraries stay local and are excluded from tab synchronization. Disabling a module keeps its data. Changing status to Unmanaged keeps the record. Each library has a separate per-account, unencrypted JSON export and replacement import. Restoring a reply library clears its sharing grants. Prior data can remain in recovery copies. There is no automatic expiry. Protect these files as you would your mail.</p>
 
   <p>A tab export can include multiple account addresses and settings. A workspace export is per account and includes private queries, labels, templates and deleted items. It is a readable JSON file. Keep it secure. Clipboard operations occur on your copy or paste action. You control exported files, clipboard history and any services used to share them.</p>
 
